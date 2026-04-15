@@ -1,0 +1,65 @@
+.sidebar{
+     background-color: #171717;
+     color: #b4b4b4;
+     height:100vh;
+     width:260px;
+     display: flex;
+     flex-direction: column;
+}
+button{
+    width:240px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #171717;
+    border: none;
+    /* padding: 5px; */
+    margin:10px;
+    border-bottom: 0.1px solid #b4b4b4;
+    cursor: pointer;
+}
+button span{
+    font-size: 15px;
+    cursor: pointer;
+}
+.logo{
+    height:23px;
+    width:23px;
+}
+
+.history{
+    border-bottom: 0.1px solid #b4b4b4;
+    padding:0px;
+    height:100%;
+
+}
+
+.history li{
+    position: relative; /* Make the li the positioning context for .fa-trash */
+    list-style: none;
+    cursor: pointer;
+    margin: 0.5rem;
+    border: 5px solid transparent;
+    font-size: 15px;
+}
+.history li:hover{
+    background-color: rgb(100,100,100,0.4);
+    border-radius: 10px;
+
+}
+
+.fa-trash{
+    cursor: pointer;
+    opacity: 0;
+    position: absolute;
+    right: 0;
+}
+
+.history li:hover .fa-trash{
+    opacity: 1;
+}
+
+.fa-trash:hover{
+    color:#f87171;
+}
